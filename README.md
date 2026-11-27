@@ -43,7 +43,13 @@ farm2home/
 3. Run `flutter pub get`.
 4. Configure the required Firebase project settings.
 5. Run the application using `flutter run`.
+## App Screenshots
 
+<p align="center">
+  <img src="screenshots/homepage.png" width="250" />
+  <img src="screenshots/marketplace.png" width="250" />
+  <img src="screenshots/profile.png" width="250" />
+</p>
 ## Project Information
 
 - **Project Name:** Farm2Home
