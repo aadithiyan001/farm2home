@@ -17,7 +17,7 @@ class _AuthScreenState extends State<AuthScreen> {
   UserRole _selectedRole = UserRole.farmer;
 
   final TextEditingController _phoneController =
-  TextEditingController(text: '9443278102');
+  TextEditingController();
 
   bool _isLoading = false;
 
