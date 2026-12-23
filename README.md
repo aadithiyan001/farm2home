@@ -16,6 +16,7 @@
 [![Latest Release](https://img.shields.io/badge/Release-v1.0.2-2E8B57?style=for-the-badge)](https://github.com/aadithiyan001/farm2home/releases)
 [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter)](https://flutter.dev/)
 [![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart)](https://dart.dev/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 [Explore Project](#-about-the-project) · [Features](#-features) · [Installation](#-getting-started) · [Roadmap](#-roadmap)
 
@@ -219,16 +220,20 @@ farm2home/
 │   └── widgets/
 │
 ├── screenshots/
+│   ├── homepage.png
+│   ├── marketplace.png
+│   └── profile.png
 │
 ├── test/
 │   ├── ai_procurement_test.dart
 │   ├── final_ui_features_test.dart
 │   └── widget_test.dart
 │
+├── .gitignore
+├── analysis_options.yaml
+├── LICENSE
 ├── pubspec.yaml
 ├── pubspec.lock
-├── analysis_options.yaml
-├── .gitignore
 └── README.md
 ```
 
@@ -250,6 +255,8 @@ farm2home/
 ```bash
 git clone https://github.com/aadithiyan001/farm2home.git
 ```
+
+Navigate into the project:
 
 ```bash
 cd farm2home
@@ -406,9 +413,19 @@ The project combines mobile application development, agricultural use cases, and
 
 ## 📄 License
 
-No open-source license has currently been added to this repository.
+Farm2Home's original source code is licensed under the **MIT License**.
 
-All rights remain with the respective owners unless a license is added. Third-party images and external resources may have separate licensing terms.
+Copyright (c) 2026 Aadithiyan G. J.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+See the [LICENSE](LICENSE) file for the complete license terms.
+
+**Third-party resources:** Images, icons, libraries, fonts, map tiles and other external resources may have their own licenses and usage conditions. They are not automatically covered by this project's MIT License.
 
 ---
 
