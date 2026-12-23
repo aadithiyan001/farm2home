@@ -1,205 +1,189 @@
-<!--
-Farm2Home — Premium project README
-Before publishing: verify the screenshot folder contents, Firebase setup steps,
-and which AI modules are connected to working services.
--->
+ <div align="center">
 
-<div align="center">
+<img src="assets/icon/app_icon.png" width="120" alt="Farm2Home logo" />
 
-<img src="assets/icon/app_icon.png" alt="Farm2Home app icon" width="112" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&pause=1200&color=238B57&center=true&vCenter=true&width=760&height=64&lines=Farm2Home;Connecting+Farmers+and+Markets;Technology+with+Purpose" alt="Farm2Home animated title" />
+# 🌱 Farm2Home
 
 ### Connecting Farmers. Empowering Agriculture.
 
-A Flutter-based agricultural marketplace designed to make it easier for farmers and customers to discover products, coordinate procurement, and access useful agricultural information.
+**A smarter connection between farms and homes.**
 
-<br />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=238B57&center=true&vCenter=true&width=700&lines=Technology+for+Agriculture;Connecting+Farmers+and+Customers;Building+a+Smarter+Marketplace;Innovation+for+Tomorrow's+Farming" alt="Animated Farm2Home tagline" />
 
-[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
-[![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev/)
-[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=111111)](https://firebase.google.com/)
-[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=111111)](https://developer.android.com/)
+<br/>
 
-[**Download Android APK**](https://github.com/aadithiyan001/farm2home/releases/latest) · [View Releases](https://github.com/aadithiyan001/farm2home/releases) · [Browse Source](https://github.com/aadithiyan001/farm2home)
+[![Download APK](https://img.shields.io/badge/Download-Android%20APK-238B57?style=for-the-badge&logo=android&logoColor=white)](https://github.com/aadithiyan001/farm2home/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Release-v1.0.2-2E8B57?style=for-the-badge)](https://github.com/aadithiyan001/farm2home/releases)
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter)](https://flutter.dev/)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart)](https://dart.dev/)
+
+[Explore Project](#-about-the-project) · [Features](#-features) · [Installation](#-getting-started) · [Roadmap](#-roadmap)
 
 </div>
 
 ---
 
-## Table of Contents
+## 🌾 About the Project
 
-- [Overview](#overview)
-- [The Problem](#the-problem)
-- [Our Approach](#our-approach)
-- [Features](#features)
-- [Application Showcase](#application-showcase)
-- [Technology Stack](#technology-stack)
-- [Architecture](#architecture)
-- [Project Structure](#project-structure)
-- [Getting Started](#getting-started)
-- [Build an Android APK](#build-an-android-apk)
-- [Backend Notifications](#backend-notifications)
-- [Security Notes](#security-notes)
-- [Testing and Quality Checks](#testing-and-quality-checks)
-- [Releases](#releases)
-- [Smart India Hackathon 2026](#smart-india-hackathon-2026)
-- [Future Scope](#future-scope)
-- [Development Tools](#development-tools)
-- [Project Information](#project-information)
-- [License](#license)
+**Farm2Home** is an agricultural technology project developed to connect farmers and customers through a digital marketplace.
+
+The platform aims to simplify agricultural product discovery, improve marketplace accessibility, and support procurement-related activities through a mobile application.
+
+Our vision is to create a more accessible agricultural ecosystem where technology helps bridge the gap between farmers and consumers.
+
+> From the farm to the home — making agricultural connections simpler.
+
+## 🎯 The Problem We're Addressing
+
+Traditional agricultural marketplaces can involve several challenges:
+
+- Limited direct access between farmers and customers.
+- Dependence on multiple intermediaries.
+- Difficulty discovering suitable markets.
+- Challenges in coordinating product pickup and procurement.
+- Limited access to useful agricultural information.
+
+## 💡 Our Solution
+
+Farm2Home brings different agricultural marketplace activities together in one application.
+
+| Area | Purpose |
+|---|---|
+| Marketplace | Discover agricultural products |
+| Farmer services | Manage product listings |
+| Procurement | Coordinate pickup and bookings |
+| Market information | Access agricultural updates |
+| Smart agriculture | Explore AI-assisted agricultural services |
 
 ---
 
-## Overview
+## 🚀 Features
 
-**Farm2Home** is a mobile application project focused on improving digital access to agricultural markets. It is designed to bring farmers and customers closer through product discovery, marketplace features, procurement coordination, and farming-related information.
+### 🛒 Marketplace
 
-The project brings several agriculture-focused modules together in one Flutter application, with Firebase used for backend services. A separate Node.js script is included for server-side Firebase Cloud Messaging (FCM) notifications.
+- Tamil Nadu agricultural marketplace.
+- Agricultural product discovery.
+- Product registration.
+- My Products management.
+- Public user profiles.
+- Selling location information.
 
-> **Project principle:** make agricultural marketplace interactions clearer, more accessible, and easier to coordinate through mobile technology.
+### 🚚 Procurement and Logistics
 
-## The Problem
+- Pickup slot interface.
+- Vehicle-related information.
+- Booking confirmation.
+- Procurement tracking.
+- Nearby procurement hub information.
+- Payment-status interface.
 
-Farmers may face challenges such as limited visibility into available markets, difficulty reaching potential buyers, fragmented procurement coordination, and limited access to timely agricultural information. The number of intermediaries and the exact challenges vary by crop, region, and supply chain.
+### 🤖 Smart Agriculture
 
-Farm2Home explores a digital approach to these challenges by providing a shared place to discover products and manage related marketplace and procurement activities.
+The project includes feature areas intended for future intelligent agricultural assistance.
 
-## Our Approach
-
-Farm2Home is designed around three connected areas:
-
-1. **Marketplace access** — help users discover agricultural products and product information.
-2. **Procurement coordination** — bring booking, pickup, tracking, and payment-status modules into the app.
-3. **Agricultural assistance** — provide market information and AI-assisted feature areas where the relevant services and data are configured.
-
-The application is a technology project, not a guarantee of crop prices, buyer availability, disease diagnosis, or financial outcomes.
-
-## Features
-
-The application includes the following feature areas and modules.
-
-### Marketplace and Product Management
-
-| Module | Purpose |
+| Feature | Purpose |
 |---|---|
-| Tamil Nadu Marketplace | Browse agricultural marketplace listings |
-| Product Registration | Add agricultural products to the app |
-| My Products | Manage a user's listed products |
-| Public Profile | Present user or farmer profile information |
-| Sell Location Map | Show a product or selling location |
+| AI Chatbot | Farming-related questions |
+| Crop Recommendations | Crop-related suggestions |
+| Price Prediction | Crop-price estimation |
+| Disease Detection | Possible crop-disease identification |
+| Demand Forecasting | Demand estimation |
+| Language Translation | Multilingual communication |
+| Crop Care | Agricultural guidance |
+| Weather | Weather information |
 
-### Procurement and Logistics
+**Implementation status:** The presence of a feature interface does not necessarily mean its AI service is connected. Live functionality depends on the relevant API, backend, and data integrations.
 
-| Module | Purpose |
-|---|---|
-| Pickup Slot | Coordinate a pickup time slot |
-| Vehicle Section | Display or manage vehicle-related information |
-| Booking Confirmation | Present booking confirmation details |
-| Procurement Tracking | Follow procurement progress |
-| Nearby Procurement Hubs | Find relevant procurement-hub information |
-| Payment Status | View payment-status information |
+### 📊 Market Information
 
-### Smart Agriculture and AI-Assisted Modules
+- Market Insights.
+- Today's Updates.
+- Agricultural information.
+- Procurement-related information.
 
-| Module | Intended purpose |
-|---|---|
-| AI Analysis | Present AI-assisted agricultural analysis |
-| AI Recommendations | Provide crop-related recommendations |
-| AI Chatbot | Support farming-related questions |
-| Crop Price Prediction | Estimate possible crop-price trends from available data |
-| Crop Disease Detection | Assist with identifying possible crop-disease symptoms |
-| Demand Forecasting | Estimate potential demand patterns |
-| Language Translation | Support communication across languages |
-| Crop Care | Provide crop-care information |
-| Weather | Present weather-related information |
+---
 
-**Implementation note:** the feature names above describe the app's modules and intended capabilities. Live AI output depends on the relevant model/API, data source, backend connection, and configuration being implemented and tested. Predictions and AI-generated suggestions should be treated as decision support, not as guaranteed results or a substitute for qualified agricultural advice.
-
-### Market Information
-
-- Market Insights
-- Today's Updates
-- Agricultural and procurement-related information
-
-## Application Showcase
-
-A look at the current Farm2Home Android application.
+## 📱 Application Showcase
 
 <div align="center">
 
+### Explore the Farm2Home experience
+
 <table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="screenshots/homepage.png" alt="Farm2Home home screen" width="220" />
-      <br /><strong>Home</strong>
-    </td>
-    <td align="center" width="33%">
-      <img src="screenshots/marketplace.png" alt="Farm2Home marketplace screen" width="220" />
-      <br /><strong>Marketplace</strong>
-    </td>
-    <td align="center" width="33%">
-      <img src="screenshots/profile.png" alt="Farm2Home profile screen" width="220" />
-      <br /><strong>Profile</strong>
-    </td>
-  </tr>
+<tr>
+<td align="center">
+<img src="screenshots/homepage.png" width="210" alt="Home screen"/>
+<br/><b>Home</b>
+</td>
+<td align="center">
+<img src="screenshots/marketplace.png" width="210" alt="Marketplace"/>
+<br/><b>Marketplace</b>
+</td>
+<td align="center">
+<img src="screenshots/profile.png" width="210" alt="Profile"/>
+<br/><b>Profile</b>
+</td>
+</tr>
 </table>
 
-[View all screenshots](https://github.com/aadithiyan001/farm2home/tree/main/screenshots)
+[View All Application Screenshots →](https://github.com/aadithiyan001/farm2home/tree/main/screenshots)
 
 </div>
 
-## Technology Stack
+---
 
-| Technology | Role in the project |
+## ⚙️ Technology Stack
+
+<div align="center">
+
+| Technology | Purpose |
 |---|---|
-| [Flutter](https://flutter.dev/) | Mobile application framework |
-| [Dart](https://dart.dev/) | Application programming language |
-| [Firebase](https://firebase.google.com/) | Backend and cloud services |
-| [Node.js](https://nodejs.org/) | Runtime for the separate notification script |
-| [Firebase Admin SDK](https://firebase.google.com/docs/admin/setup) | Server-side Firebase messaging integration |
-| [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging) | Push-notification delivery |
-| [Android Studio](https://developer.android.com/studio) | Development and Android testing environment |
+| Flutter | Mobile application framework |
+| Dart | Application programming language |
+| Android Studio | Android development |
+| Node.js | Separate optional notification component |
+| Firebase Admin SDK | Optional server-side notification integration |
+| Firebase Cloud Messaging | Optional push notifications |
 
-## Architecture
+</div>
 
-The diagram below is a **high-level project view**. It shows the known Flutter, Firebase, and notification components; AI connections are represented as optional because their live provider configuration has not been verified here.
+### Application Architecture
 
 ```mermaid
-flowchart TB
-    USERS[Farmers and Customers]
-    APP[Farm2Home Mobile App<br/>Flutter and Dart]
-    MODULES[Marketplace · Products<br/>Procurement · Market Information]
-    FIREBASE[Firebase Backend]
-    NOTIFY[Node.js FCM Dispatcher<br/>Firebase Admin SDK]
-    FCM[Firebase Cloud Messaging]
-    AI[AI Models or APIs<br/>when configured]
-
-    USERS --> APP
-    APP --> MODULES
-    APP <--> FIREBASE
-    NOTIFY --> FCM
-    FCM --> APP
-    APP -. optional integration .-> AI
+flowchart TD
+    A["Farmers and Customers"] --> B["Farm2Home Mobile App"]
+    B --> C["Demo Authentication"]
+    B --> D["Marketplace"]
+    B --> E["Product Management"]
+    B --> F["Procurement Features"]
+    B --> G["Agricultural Information"]
+    H["Optional Node.js Service"] -.-> I["Firebase Cloud Messaging"]
 ```
 
-## Project Structure
+*The notification component is separate from the current demo authentication flow.*
 
-The repository is organised around the Flutter application, platform-specific folders, assets, and the notification component.
+---
+
+## 🏗️ Project Structure
 
 ```text
 farm2home/
-├── android/                  # Android platform project
-├── ios/                      # iOS platform project
-├── web/                      # Flutter web platform files
+│
+├── android/
+├── ios/
+├── macos/
+├── web/
+│
 ├── assets/
 │   ├── crops/
 │   ├── vehicles/
 │   ├── farmers/
 │   ├── hero/
 │   └── icon/
+│
 ├── backend/
 │   └── send_fcm_notification.js
+│
 ├── lib/
 │   ├── models/
 │   ├── screens/
@@ -207,162 +191,177 @@ farm2home/
 │   ├── state/
 │   ├── theme/
 │   └── widgets/
+│
 ├── screenshots/
+│
 ├── pubspec.yaml
 ├── pubspec.lock
 ├── analysis_options.yaml
-├── .gitignore
 └── README.md
 ```
 
-## Getting Started
+---
 
-These instructions describe the standard Flutter workflow. A local run also requires the Firebase configuration expected by this project.
+## 💻 Getting Started
 
-### Prerequisites
+### Requirements
 
-- Flutter SDK and Dart SDK
-- Android Studio with the Android SDK
+- Flutter SDK
+- Dart SDK
+- Android Studio
+- Android SDK
 - Git
-- Access to the Farm2Home repository
-- The Firebase app configuration required by the project
+- Android device or emulator
 
 ### 1. Clone the repository
 
 ```bash
 git clone https://github.com/aadithiyan001/farm2home.git
+```
+
+```bash
 cd farm2home
 ```
 
-The repository is currently private. A GitHub account must be granted repository access before cloning it.
-
-### 2. Install Flutter dependencies
+### 2. Install dependencies
 
 ```bash
 flutter pub get
 ```
 
-### 3. Configure Firebase
-
-Set up the Firebase configuration required by the Flutter app and the Android project. Use the configuration belonging to the correct Firebase project and keep administrative credentials outside the source repository.
-
-### 4. Run the application
-
-Connect an Android device with debugging enabled or start an Android emulator, then run:
+### 3. Run the application
 
 ```bash
 flutter run
 ```
 
-## Build an Android APK
+The current demo authentication flow does not require Firebase authentication configuration.
 
-To generate a release APK:
+### Build a Release APK
 
 ```bash
 flutter build apk --release
 ```
 
-The standard Flutter output path is:
+Standard output:
 
 ```text
 build/app/outputs/flutter-apk/app-release.apk
 ```
 
-The `build/` directory contains generated files and should not be uploaded as source code. Publish the APK as a GitHub Release asset instead.
+Publish the generated APK through GitHub Releases rather than committing generated build files to the source repository.
 
-## Backend Notifications
+---
 
-The repository includes `backend/send_fcm_notification.js`, a Node.js reference script using the Firebase Admin SDK to send Firebase Cloud Messaging notifications for example application events.
+## 📦 Latest Release
 
-The script is intended to run in a trusted server-side environment. It is **not** part of the Flutter client and must not be packaged into the Android app. A valid Firebase Admin service-account credential must be supplied securely through the server environment; never commit the credential JSON file or paste private keys into source code.
+<div align="center">
 
-## Security Notes
+### Farm2Home v1.0.2
 
-- Never commit Firebase service-account JSON files, private API keys, signing keys, or passwords.
-- Keep `.env`, `serviceAccountKey.json`, keystores, and local machine configuration out of Git.
-- Apply Firebase Security Rules that match the app's data-access requirements.
-- Validate data and permissions on trusted backend services; do not rely only on client-side checks.
-- Review the repository for accidentally committed credentials before changing its visibility.
+<img src="https://img.shields.io/badge/STATUS-PUBLISHED-238B57?style=for-the-badge" alt="Published"/>
 
-## Testing and Quality Checks
+**Android Release**
 
-Run these checks from the project root when the relevant dependencies and tests are available:
+[![Download APK](https://img.shields.io/badge/Download%20Farm2Home-APK-238B57?style=for-the-badge&logo=android)](https://github.com/aadithiyan001/farm2home/releases/latest)
 
-```bash
-flutter doctor -v
-flutter analyze
-flutter test
-flutter build apk --release
-```
+</div>
 
-A successful local build does not by itself verify every app flow, Firebase rule, notification route, or AI integration. Test those features on the intended device and backend environment before publishing a release.
-
-## Releases
-
-### Latest Android Release
-
-[![Download latest APK](https://img.shields.io/badge/Download-Latest%20Android%20APK-238636?style=for-the-badge&logo=android&logoColor=white)](https://github.com/aadithiyan001/farm2home/releases/latest)
-
-- **Latest GitHub release tag:** `v1.0.1`
-- **Release asset:** `app-arm64-v8a-release.apk`
-- **Package format:** Android APK (ARM64)
-- **Release page:** [GitHub Releases](https://github.com/aadithiyan001/farm2home/releases)
-
-> The release tag is the GitHub release identifier. The Flutter package version in `pubspec.yaml` is maintained separately.
-
-The `releases/latest` link points to the newest published GitHub Release. Since the repository is private, only users with repository access can view the release and download its assets.
-
-## Smart India Hackathon 2026
-
-Farm2Home was developed as a project for **Smart India Hackathon (SIH) 2026**. The project explores how mobile technology, digital marketplaces, cloud services, and AI-assisted capabilities can support agricultural market access and procurement coordination.
-
-## Future Scope
-
-Potential areas for continued development include:
-
-- Connect and validate AI modules against reliable, region-appropriate data sources.
-- Improve the quality and explainability of crop-price and demand estimates.
-- Expand regional-language support.
-- Strengthen marketplace discovery and procurement workflows.
-- Improve accessibility, performance, and usability across devices.
-- Add automated tests for critical application and backend flows.
-
-## Development Tools
-
-The following tools supported the development workflow:
-
-- **Android Studio** — application development and Android testing.
-- **Google Antigravity** — AI-assisted development support.
-- **ChatGPT** — technical guidance, debugging support, and problem-solving assistance.
-
-These are development tools; the core application technologies are listed separately in the Technology Stack section.
-
-## Project Information
-
-| Item | Details |
+| Release information | Details |
 |---|---|
-| Project name | Farm2Home |
-| Domain | Agriculture technology |
-| Application type | Mobile application |
-| Framework | Flutter |
-| Language | Dart |
-| Backend | Firebase |
-| Notification component | Node.js and Firebase Admin SDK |
-| Latest GitHub release tag | `v1.0.1` |
-| Project context | Smart India Hackathon 2026 |
+| Version | v1.0.2 |
+| Platform | Android |
+| APK | app-arm64-v8a-release.apk |
+| Architecture | ARM64 |
+| Distribution | GitHub Releases |
 
-## License
+[View all releases →](https://github.com/aadithiyan001/farm2home/releases)
 
-No open-source license has been added to this repository. Until a license is selected and included, do not assume that permission has been granted to reuse, modify, or redistribute this project's code or assets.
+---
+
+## 🗺️ Roadmap
+
+Our development direction:
+
+- [x] Flutter application development.
+- [x] Initial Android APK release.
+- [x] Demo authentication integration.
+- [x] GitHub source repository.
+- [x] v1.0.2 Android release.
+- [ ] Improve marketplace workflows.
+- [ ] Strengthen application testing.
+- [ ] Develop production-ready authentication and backend.
+- [ ] Integrate and validate AI-assisted services.
+- [ ] Expand multilingual support.
+- [ ] Improve application accessibility.
+
+*The roadmap describes planned work, not completed functionality.*
+
+---
+
+## 🔐 Security
+
+- Never commit private API keys or passwords.
+- Keep service-account credentials outside GitHub.
+- Do not upload `.env` files containing secrets.
+- Keep Android signing keys private.
+- Validate backend permissions and data.
+- Review repository contents before changing its visibility.
+
+---
+
+## 🏆 Project Background
+
+**Smart India Hackathon 2026**
+
+Farm2Home was developed in the context of Smart India Hackathon 2026, exploring how technology can help address agricultural marketplace challenges.
+
+The project combines mobile application development, agricultural use cases, and ideas for intelligent digital services.
+
+---
+
+## 🔮 Future Scope
+
+- AI-assisted crop recommendations.
+- Reliable crop-price analysis.
+- Crop disease identification integrations.
+- Demand forecasting.
+- Regional-language support.
+- Improved procurement management.
+- Production backend and authentication.
+- Better accessibility and performance.
+
+---
+
+## 🧰 Development Tools
+
+| Tool | Usage |
+|---|---|
+| Android Studio | Development and testing |
+| Google Antigravity | AI-assisted coding |
+| ChatGPT | Technical guidance and debugging |
+| Canva | Visual design and project presentation |
+
+---
+
+## 📄 License
+
+No open-source license has currently been added to this repository. All rights remain with the respective owners unless a license is added.
 
 ---
 
 <div align="center">
 
-### Farm2Home
+<img src="assets/icon/app_icon.png" width="76" alt="Farm2Home logo"/>
 
-**Connecting Farmers. Empowering Agriculture.**
+# 🌱 Farm2Home
 
-*Technology with purpose. Built around agriculture.*
+### Connecting Farmers. Empowering Agriculture.
+
+**Technology with Purpose. Innovation for Agriculture.**
+
+[Download App](https://github.com/aadithiyan001/farm2home/releases/latest) · [GitHub Repository](https://github.com/aadithiyan001/farm2home)
+
+<sub>Built with Flutter and Dart.</sub>
 
 </div>
