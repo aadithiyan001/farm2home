@@ -51,9 +51,9 @@ Farm2Home brings different agricultural marketplace activities together in one a
 |---|---|
 | Marketplace | Discover agricultural products |
 | Farmer services | Manage product listings |
-| Procurement | Coordinate pickup and bookings |
-| Market information | Access agricultural updates |
-| Smart agriculture | Explore AI-assisted agricultural services |
+| Procurement | Explore pickup and booking workflows |
+| Market information | Access agricultural reference information |
+| Smart agriculture | Explore rule-based agricultural assistance |
 
 ---
 
@@ -61,45 +61,65 @@ Farm2Home brings different agricultural marketplace activities together in one a
 
 ### 🛒 Marketplace
 
-- Tamil Nadu agricultural marketplace.
+- Tamil Nadu agricultural marketplace interface.
 - Agricultural product discovery.
 - Product registration.
 - My Products management.
-- Public user profiles.
+- User profile features.
 - Selling location information.
 
 ### 🚚 Procurement and Logistics
 
 - Pickup slot interface.
 - Vehicle-related information.
-- Booking confirmation.
-- Procurement tracking.
-- Nearby procurement hub information.
+- Booking confirmation interface.
+- Procurement tracking interface.
+- Procurement hub information.
 - Payment-status interface.
+
+*Note: Procurement and booking workflows are currently part of the application prototype. They are not connected to a live logistics or payment backend.*
 
 ### 🤖 Smart Agriculture
 
-The project includes feature areas intended for future intelligent agricultural assistance.
+The application includes agricultural assistance features using local rule-based logic and prototype interfaces.
 
-| Feature | Purpose |
-|---|---|
-| AI Chatbot | Farming-related questions |
-| Crop Recommendations | Crop-related suggestions |
-| Price Prediction | Crop-price estimation |
-| Disease Detection | Possible crop-disease identification |
-| Demand Forecasting | Demand estimation |
-| Language Translation | Multilingual communication |
-| Crop Care | Agricultural guidance |
-| Weather | Weather information |
+| Feature | Purpose | Current implementation |
+|---|---|---|
+| Crop Recommendations | Crop-related suggestions | Rule-based prototype |
+| Crop Analysis | Basic agricultural analysis | Local simulation |
+| Price Prediction | Crop-price estimation | Not connected to a live prediction model |
+| Disease Detection | Possible crop-disease identification | Not connected to a production AI model |
+| Demand Forecasting | Demand estimation | Rule-based simulation |
+| AI Chatbot | Farming-related questions | Not connected to a live AI service |
+| Language Translation | Multilingual communication | Integration planned |
+| Crop Care | Agricultural guidance | Prototype feature |
 
-**Implementation status:** The presence of a feature interface does not necessarily mean its AI service is connected. Live functionality depends on the relevant API, backend, and data integrations.
+**Implementation transparency:** These feature names describe the intended functionality. They should not be interpreted as proof of connected AI models, external APIs, or production-ready services.
 
 ### 📊 Market Information
 
 - Market Insights.
-- Today's Updates.
-- Agricultural information.
+- Agricultural updates.
+- APMC reference market prices.
 - Procurement-related information.
+
+*Market prices are static reference data and are not real-time market feeds.*
+
+### 🔔 Notifications
+
+- Android local notification support.
+- Notification scheduling using Flutter notification packages.
+- Separate optional Node.js Firebase Cloud Messaging reference script.
+
+*Remote push notifications are not integrated into the main Flutter application.*
+
+### 📴 Offline Support
+
+- Local application data storage.
+- Local offline queue management.
+- Local-only synchronization workflow.
+
+*The current synchronization feature does not upload queued data to a remote server.*
 
 ---
 
@@ -134,33 +154,37 @@ The project includes feature areas intended for future intelligent agricultural 
 
 ## ⚙️ Technology Stack
 
-<div align="center">
-
 | Technology | Purpose |
 |---|---|
 | Flutter | Mobile application framework |
 | Dart | Application programming language |
-| Android Studio | Android development |
-| Node.js | Separate optional notification component |
-| Firebase Admin SDK | Optional server-side notification integration |
-| Firebase Cloud Messaging | Optional push notifications |
+| SharedPreferences | Local demo authentication and preferences |
+| flutter_local_notifications | Android local notifications |
+| timezone | Notification scheduling support |
+| flutter_map | Map interface |
+| OpenStreetMap | Map tile data |
+| geolocator | Location functionality |
+| Node.js | Separate optional notification reference component |
+| Firebase Admin SDK | Optional server-side notification reference |
+| Firebase Cloud Messaging | Optional remote notification integration |
 
-</div>
+**Backend status:** The current Flutter application operates primarily as a local prototype. It does not have a connected production backend, live authentication service, payment gateway, or external AI API.
 
 ### Application Architecture
 
 ```mermaid
 flowchart TD
-    A["Farmers and Customers"] --> B["Farm2Home Mobile App"]
-    B --> C["Demo Authentication"]
+    A["Farmers and Customers"] --> B["Farm2Home Flutter App"]
+    B --> C["Local Demo Authentication"]
     B --> D["Marketplace"]
     B --> E["Product Management"]
     B --> F["Procurement Features"]
     B --> G["Agricultural Information"]
-    H["Optional Node.js Service"] -.-> I["Firebase Cloud Messaging"]
+    B --> H["Local Storage"]
+    I["Optional Node.js Reference Script"] -.-> J["Firebase Cloud Messaging"]
 ```
 
-*The notification component is separate from the current demo authentication flow.*
+*The optional notification reference component is separate from the current demo authentication and application workflows.*
 
 ---
 
@@ -173,6 +197,8 @@ farm2home/
 ├── ios/
 ├── macos/
 ├── web/
+├── windows/
+├── linux/
 │
 ├── assets/
 │   ├── crops/
@@ -194,9 +220,15 @@ farm2home/
 │
 ├── screenshots/
 │
+├── test/
+│   ├── ai_procurement_test.dart
+│   ├── final_ui_features_test.dart
+│   └── widget_test.dart
+│
 ├── pubspec.yaml
 ├── pubspec.lock
 ├── analysis_options.yaml
+├── .gitignore
 └── README.md
 ```
 
@@ -235,9 +267,21 @@ flutter pub get
 flutter run
 ```
 
-The current demo authentication flow does not require Firebase authentication configuration.
+The current demo authentication flow uses local storage and does not require Firebase Authentication configuration.
 
-### Build a Release APK
+### 4. Run static analysis
+
+```bash
+flutter analyze
+```
+
+### 5. Run tests
+
+```bash
+flutter test
+```
+
+### 6. Build a Release APK
 
 ```bash
 flutter build apk --release
@@ -249,7 +293,20 @@ Standard output:
 build/app/outputs/flutter-apk/app-release.apk
 ```
 
-Publish the generated APK through GitHub Releases rather than committing generated build files to the source repository.
+Publish generated APKs through GitHub Releases rather than committing generated build files to the source repository.
+
+---
+
+## 🔐 Demo Authentication
+
+Farm2Home currently provides local demo authentication.
+
+- Farmer Demo access.
+- Customer Demo access.
+- Local session and preference storage.
+- SharedPreferences-based demo flow.
+
+**Important:** This is not production authentication. The current implementation does not provide server-side identity verification, OTP authentication, or Firebase Authentication.
 
 ---
 
@@ -285,13 +342,15 @@ Our development direction:
 
 - [x] Flutter application development.
 - [x] Initial Android APK release.
-- [x] Demo authentication integration.
+- [x] Local demo authentication.
 - [x] GitHub source repository.
 - [x] v1.0.2 Android release.
+- [x] Android local notification support.
 - [ ] Improve marketplace workflows.
 - [ ] Strengthen application testing.
 - [ ] Develop production-ready authentication and backend.
 - [ ] Integrate and validate AI-assisted services.
+- [ ] Integrate live agricultural market data.
 - [ ] Expand multilingual support.
 - [ ] Improve application accessibility.
 
@@ -307,6 +366,7 @@ Our development direction:
 - Keep Android signing keys private.
 - Validate backend permissions and data.
 - Review repository contents before changing its visibility.
+- Restrict client API keys through the relevant provider settings.
 
 ---
 
@@ -346,7 +406,9 @@ The project combines mobile application development, agricultural use cases, and
 
 ## 📄 License
 
-No open-source license has currently been added to this repository. All rights remain with the respective owners unless a license is added.
+No open-source license has currently been added to this repository.
+
+All rights remain with the respective owners unless a license is added. Third-party images and external resources may have separate licensing terms.
 
 ---
 
